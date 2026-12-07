@@ -5,7 +5,6 @@ description = "Work with JSON using a schema! RFC8927"
 licences = ["Apache-2.0"]
 repository = { type = "github", user = "lpil", repo = "json-typedef" }
 links = [
-  { title = "JSON-Typedef", href = "https://jsontypedef.com/" },
   { title = "RFC8927", href = "https://datatracker.ietf.org/doc/html/rfc8927" },
   { title = "Sponsor", href = "https://github.com/sponsors/lpil" },
 ]
