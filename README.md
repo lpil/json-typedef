@@ -10,7 +10,6 @@ shape of your JSON data. This library provides encoders and decoders for the
 JSON-Typedef schema format, and can generate Gleam encoders and decoders for a
 given schema.
 
-- [JSON-Typedef website](https://jsontypedef.com/)
 - [RFC8927](https://datatracker.ietf.org/doc/html/rfc8927)
 
 For example, if you have this JSON-Typedef schema:
